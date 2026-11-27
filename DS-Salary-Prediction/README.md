@@ -19,8 +19,17 @@ This project explores the `ds_salaries[1]` dataset to uncover how factors such a
 * **Deep Learning:** TensorFlow / Keras
 * **Environment:** Google Colab / Jupyter Notebook
 
-## Repository Structure
+## Repository Structure ## Visualizations
 ```text
 ├── ds_salaries_model.ipynb   # Main notebook containing EDA, preprocessing, and ANN training
 ├── ds_salaries[1].csv           # Dataset used for training and evaluation
 └── README.md                 # Project documentation
+```
+
+## Visualizations
+
+<img width="835" height="818" alt="Ekran görüntüsü 2026-06-03 025135" src="https://github.com/user-attachments/assets/64609cf0-28b7-4c6c-88b3-1bd6511d3b60" />
+<img width="750" height="298" alt="Ekran görüntüsü 2026-11-27 225036" src="https://github.com/user-attachments/assets/db1b1ef2-7bf6-40be-8174-12074704edd7" />
+<img width="1071" height="599" alt="Ekran görüntüsü 2026-06-01 054547" src="https://github.com/user-attachments/assets/e7125e5e-63b8-4c5f-8264-8daa40cbb9f4" />
+<img width="2752" height="1536" alt="9grafik" src="https://github.com/user-attachments/assets/3dba52a9-bca3-4f62-bb2f-386377584c01" />
+<img width="738" height="672" alt="Ekran görüntüsü 2026-05-31 044301" src="https://github.com/user-attachments/assets/802bedc8-a597-4a00-a424-7e4c32b50f22" />
